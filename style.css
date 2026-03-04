@@ -1,0 +1,49 @@
+
+header {
+    background-image: url(https://thumbs.dreamstime.com/b/f-fighter-jet-vibrant-color-scheme-soaring-over-vast-mountain-range-clear-day-dynamic-image-f-fighter-jet-346104293.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px;
+    text-align: center;
+    
+}
+
+.h1he {
+    padding-top: 70px;
+}
+
+.carousel-inner img {
+  margin: auto;
+  width: 50px;
+}
+
+h1 {
+    padding: 20px;
+    text-align: center;
+    
+}
+
+/* 
+.card {
+    height: 220px;
+    left: 15%;   
+    margin: 0 10px 0 10px;
+    object-fit: cover;
+} */
+
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: fill;
+}
+
+.accordion {
+    --bs-accordion-active-bg: #ffffff;
+    --bs-accordion-active-color: #000000;
+}
+
+
+footer {
+    background-color: rgba(163, 162, 162, 0.281);
+}
+
